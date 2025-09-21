@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "context7": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp",
+        "--api-key",
+        "ctx7sk-7f5421b8-e177-41c9-90b1-cd3078d98386"
+      ]
+    },
+    "server-sequential-thinking": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@smithery/cli@latest",
+        "run",
+        "@smithery-ai/server-sequential-thinking",
+        "--key",
+        "d056310b-da88-413c-b39f-c1bc2d13c92e",
+        "--profile",
+        "level-barracuda-xTOa9c"
+      ]
+    }
+  }
+}
